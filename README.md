@@ -2,6 +2,42 @@
 
 Select a season for local raids on official SPT 5.0.0, build 48982. The snow renderer targets Windows x64 and Direct3D 11. Other mods that override the same weather, foliage or terrain can conflict.
 
+## Seasonal showcase
+
+### Summer
+
+![Lakeshore and green forest in Summer](screenshots/summer.png)
+
+### Autumn
+
+![Orange shrubs along the Autumn forest road](screenshots/autumn.png)
+
+### Late Autumn
+
+![Late Autumn foliage around the lumber yard](screenshots/Late%20Autumn.png)
+
+### Winter
+
+![The snow-covered lumber yard in Winter](screenshots/Winter2.png)
+
+![Frost at the edges of the view over a snowy road](screenshots/winter1.png)
+
+### Early Spring
+
+![Patchy snow along the Early Spring shoreline](screenshots/Early%20Spring.png)
+
+### Spring
+
+![Flowering ground cover beside the forest road](screenshots/Spring.png)
+
+## Factory showcase
+
+![Snow beneath the damaged Factory roof](screenshots/Factory1.png)
+
+![Snow in the Factory courtyard](screenshots/Factory2.png)
+
+![Winter view across the Factory floor](screenshots/Factory3.png)
+
 ## Install
 
 1. Close SPT and the game.
@@ -43,6 +79,8 @@ Keep `winterWeather` on Natural for native forecast generation and seasonal weig
 Early Spring uses patchy snow at a fixed 85% strength. Bare ground remains visible. The old F12 snow slider has been removed and previous slider settings are ignored.
 
 ## Local raid weather
+
+![Practice mode settings with Summer, no precipitation, light wind and no fog](screenshots/Practice-mode-settings.png)
 
 In Practice mode settings, **As Online** is the default for each raid. It keeps the current server season and forecast, even with Random weather off. The three weather controls stay disabled until you select a specific season and turn Random weather off. No connection to live servers is required. Random weather leaves the three weather channels to the game and keeps the season selector available.
 
