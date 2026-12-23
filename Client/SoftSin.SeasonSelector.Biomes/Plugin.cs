@@ -19,7 +19,7 @@ using UnityEngine.SceneManagement;
 
 namespace SoftSin.SeasonSelector.Biomes;
 
-[BepInPlugin("com.krieggeist.norvinskweatherauthority", "Norvinsk_Weather_Authority", "1.0.3")]
+[BepInPlugin("com.krieggeist.norvinskweatherauthority", "Norvinsk_Weather_Authority", "1.0.0")]
 [BepInIncompatibility("com.softsin.seasonselector.summerpoc")]
 [BepInIncompatibility("com.softsin.seasonselector.winterpoc")]
 public sealed class Plugin : BasePlugin
@@ -157,6 +157,8 @@ public sealed class Plugin : BasePlugin
 			manualLogSource6.LogError(bepInExErrorLogInterpolatedStringHandler);
 		}
 	}
+
+	internal static bool WinterWeatherSelected => (active?.Season ?? ReadSelection(ESeason.Autumn)) == ESeason.Winter;
 
 	private static ESeason ReadSelection(ESeason incoming)
 	{

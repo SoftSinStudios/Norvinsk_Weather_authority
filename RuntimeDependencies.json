@@ -5,8 +5,8 @@
     "unity": "6000.5.7f1",
     "platform": "Windows x64 / D3D11",
     "sdk": ".NET 10",
-    "server": "1.0.3",
-    "client": "1.0.3",
+    "server": "1.0.0",
+    "client": "1.0.0",
     "interopRuntime": "1.6.26.0"
   },
   "externalBuildReferences": {

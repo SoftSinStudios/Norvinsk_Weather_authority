@@ -19,7 +19,7 @@ public sealed record ModMetadata : IModMetadata
     public string Name { get; init; } = "NorvinskWeatherAuthority";
     public string Author { get; init; } = "krieggeist";
     public List<string>? Contributors { get; init; }
-    public Version Version { get; init; } = new("1.0.3");
+    public Version Version { get; init; } = new("1.0.0");
     public VersionRange SptVersion { get; init; } = new(">=5.0.0 <5.0.1");
     public bool HasPrepatcher { get; init; } = false;
     public List<string>? Incompatibilities { get; init; }

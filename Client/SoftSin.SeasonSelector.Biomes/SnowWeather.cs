@@ -97,6 +97,7 @@ internal static class SnowWeather
 		harmony.Patch(original3, new HarmonyMethod(typeof(SnowWeather), "BeforeWetting"));
 		MethodInfo original4 = AccessTools.DeclaredMethod(typeof(RainfallDrops), "Draw", new Type[1] { typeof(Camera) }) ?? throw new MissingMethodException("RainfallDrops.Draw(Camera)");
 		harmony.Patch(original4, new HarmonyMethod(typeof(SnowWeather), "BeforeDrawRain"));
+		PatchWeatherCurve(harmony, "Cloudiness", nameof(SnowClouds));
 		if (nativeWeather)
 		{
 			logger.LogInfo("Native winter weather flow ready; forecast drives precipitation, clouds, fog and wind.");
@@ -105,7 +106,6 @@ internal static class SnowWeather
 		try
 		{
 			PatchWeatherCurve(harmony, "Fog", "BlizzardFog");
-			PatchWeatherCurve(harmony, "Cloudiness", "BlizzardClouds");
 			PatchWeatherCurve(harmony, "Rain", "BlizzardRain");
 			PatchWeatherCurve(harmony, "Wind", "BlizzardWind");
 			PatchWeatherCurve(harmony, "TopWind", "BlizzardWind");
@@ -162,14 +162,29 @@ internal static class SnowWeather
         harmony.Patch(getter, postfix: new HarmonyMethod(typeof(SnowWeather), postfix));
     }
 
+    private static float SnowIntensity(float forecastRain)
+    {
+        return Math.Clamp(RaidWeatherMenu.ManualPrecipitation ?? forecastRain, 0f, 1f);
+    }
+
+    internal static float WithSnowClouds(float forecastClouds, float snowfall)
+    {
+        if (!(snowfall > 0f)) return forecastClouds;
+        // Native cloudiness uses -1 (clear) through 1 (overcast).
+        // The Storm preset starts at 0.85 precipitation.
+        float minimum = Math.Min(1f, 0.35f + snowfall * (0.65f / 0.85f));
+        return Math.Max(forecastClouds, minimum);
+    }
+
+    private static void SnowClouds(WeatherCurveBase __instance, ref float __result)
+    {
+        if (Plugin.WinterWeatherSelected)
+            __result = WithSnowClouds(__result, SnowIntensity(__instance.Rain));
+    }
+
     private static void BlizzardFog(ref float __result)
     {
         if (BlizzardActive) __result = Mathf.Lerp(__result, Mathf.Max(__result, 0.035f), BlizzardStrength);
-    }
-
-    private static void BlizzardClouds(ref float __result)
-    {
-        if (BlizzardActive) __result = Mathf.Lerp(__result, Mathf.Max(__result, 1f), BlizzardStrength);
     }
 
     private static void BlizzardRain(ref float __result)
@@ -205,7 +220,7 @@ internal static class SnowWeather
                 if (root.TryGetProperty("RampSteps", out var steps)) nextSteps = steps.GetInt32();
                 if (root.TryGetProperty("RampSeconds", out var seconds)) nextSeconds = seconds.GetDouble();
                 if (nextSteps < 1 || nextSteps > 20 || !double.IsFinite(nextSeconds) || nextSeconds < 5 || nextSeconds > 3600)
-                    throw new FormatException("Snow ramp requires 1–20 steps and a duration from 5 to 3600 seconds.");
+                    throw new FormatException("Snow ramp requires 1â€“20 steps and a duration from 5 to 3600 seconds.");
             }
             if (next != blizzard) log?.LogInfo($"Live blizzard: {(next ? "enabled" : "disabled")}; enhanced fog and wind.");
             if (nextRamp != rampEnabled || nextSeconds != rampSeconds || nextSteps != rampSteps)
@@ -327,10 +342,7 @@ internal static class SnowWeather
 
 	private static void BeforeControlSnow(PrecipitationController __instance, ref float __0)
 	{
-		if (!SnowCoverage.WinterActive)
-		{
-			return;
-		}
+		if (!Plugin.WinterWeatherSelected) return;
 		try
 		{
 			SnowFlakes snowFlakes = __instance._snowFlakes;
@@ -345,52 +357,20 @@ internal static class SnowWeather
 				originalFlakesEnabled = flakes.enabled;
 				originalFlakesActive = flakes.gameObject.activeSelf;
 				__instance.ApplySurfaceSnow(winter: true);
-				if (nativeWeather)
-				{
-					if (!flakes.gameObject.activeSelf)
-					{
-						flakes.gameObject.SetActive(value: true);
-					}
-					if (!flakes.enabled)
-					{
-						flakes.enabled = true;
-					}
-				}
-				else
-				{
-					storm = IsStorm();
-				}
+				if (!nativeWeather)
+                    storm = IsStorm();
 			}
-			if (!nativeWeather)
-			{
-				ReadBlizzardSetting();
-				UpdateRamp();
-				if (rampEnabled)
-				{
-					__0 = rampIntensity;
-				}
-				else if (blizzard)
-				{
-					__0 = 1f;
-				}
-				else if (storm && __0 > 0.001f)
-				{
-					__0 = Mathf.Max(__0, 0.85f);
-				}
-				bool flag = !rampEnabled || rampIntensity > 0f;
-				if (flag && !flakes.gameObject.activeSelf)
-				{
-					flakes.gameObject.SetActive(value: true);
-				}
-				if (flakes.enabled != flag)
-				{
-					flakes.enabled = flag;
-				}
-				if (!flag)
-				{
-					flakes.Intensity = 0f;
-				}
-			}
+            if (!nativeWeather)
+            {
+                ReadBlizzardSetting();
+                UpdateRamp();
+            }
+            var curve = WeatherController.Instance?.WeatherCurve?.TryCast<WeatherCurveBase>();
+            __0 = SnowIntensity(curve == null ? __0 : curve.Rain);
+            bool falling = __0 > 0f;
+            if (falling && !flakes.gameObject.activeSelf) flakes.gameObject.SetActive(true);
+            if (!falling) flakes.Intensity = 0f;
+            if (flakes.enabled != falling) flakes.enabled = falling;
 		}
 		catch (Exception t)
 		{

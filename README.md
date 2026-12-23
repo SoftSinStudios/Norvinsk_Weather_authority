@@ -1,4 +1,4 @@
-# Norvinsk Weather Authority 1.0.3
+# Norvinsk Weather Authority 1.0.0
 
 Select a season for local raids on official SPT 5.0.0, build 48982. The snow renderer targets Windows x64 and Direct3D 11. Other mods that override the same weather, foliage or terrain can conflict.
 
@@ -37,6 +37,12 @@ Select a season for local raids on official SPT 5.0.0, build 48982. The snow ren
 ![Snow in the Factory courtyard](screenshots/Factory2.png)
 
 ![Winter view across the Factory floor](screenshots/Factory3.png)
+
+### Factory at night
+
+![Winter on Factory at night, first view](screenshots/Factory_Night1.png)
+
+![Winter on Factory at night, second view](screenshots/Factory_Night2.png)
 
 ## Install
 
@@ -84,7 +90,7 @@ Early Spring uses patchy snow at a fixed 85% strength. Bare ground remains visib
 
 In Practice mode settings, **As Online** is the default for each raid. It keeps the current server season and forecast, even with Random weather off. The three weather controls stay disabled until you select a specific season and turn Random weather off. No connection to live servers is required. Random weather leaves the three weather channels to the game and keeps the season selector available.
 
-With a specific season selected and Random weather off, the panel starts with no precipitation, light wind and no fog. Manual precipitation uses 0%, 25%, 50%, 75% and 100% for No precipitation, Light, Medium, Hard and Heavy. Manual wind uses No wind, Light, Medium and High. Fog uses No fog, Light fog and Heavy fog. Manual settings apply at local spawn. Cloud cover and temperature stay on the original forecast.
+With a specific season selected and Random weather off, the panel starts with no precipitation, light wind and no fog. Manual precipitation uses 0%, 25%, 50%, 75% and 100% for No precipitation, Light, Medium, Hard and Heavy. Manual wind uses No wind, Light, Medium and High. Fog uses No fog, Light fog and Heavy fog. Manual settings apply at local spawn. Temperature follows the forecast. During Winter, snowfall sets a minimum cloud cover that increases with precipitation intensity. Dry weather keeps the forecast sky and settled snow.
 
 As Online inherits the server cold settings. An explicit nonwinter season disables local frostbite and its damage. An explicit Winter selection uses the configured frostbite and damage settings when available. The server continues to generate its own forecast.
 
@@ -94,7 +100,7 @@ Close the game and server. Back up config.json. Remove the Norvinsk_Weather_Auth
 
 ## Maps and limitations
 
-Woods was exercised across all six seasons. Factory day shows winter accumulation in its yard and parts of the damaged building. The server generated Labyrinth and Icebreaker during transit tests. Icebreaker uses its native Winter environment. A full six-season matrix on every map, Factory night, and return transit are outside the verified coverage.
+Woods was exercised across all six seasons. Factory day and night show winter accumulation in its yard and parts of the damaged building. The server generated Labyrinth and Icebreaker during transit tests. Icebreaker uses its native Winter environment. A full six-season matrix on every map and return transit are outside the verified coverage.
 
 ## Build the managed plugins
 

@@ -28,6 +28,8 @@ internal static class RaidWeatherMenu
     private static ManualLogSource log = null!;
     internal static ESeason? SelectedSeason => selected is {} s ? Seasons[s.Season] : null;
 
+    internal static float? ManualPrecipitation => selected is {} s && RaidSeasonChoice.ManualWeather(s.Season, s.Random) ? s.Rain / 4f : null;
+
     internal static void Install(ManualLogSource logger)
     {
         log=logger;
