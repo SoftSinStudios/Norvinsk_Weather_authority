@@ -1,0 +1,7 @@
+{
+  "Blizzard": false,
+  "RampEnabled": false,
+  "RampSeconds": 300,
+  "RampSteps": 4,
+  "NativeWeather": true
+}

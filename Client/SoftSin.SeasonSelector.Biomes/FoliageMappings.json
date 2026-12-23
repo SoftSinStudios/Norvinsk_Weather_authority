@@ -1,0 +1,92 @@
+{
+  "Summer": {
+    "americanhollybark": {
+      "Name": "AmericanHollyBark",
+      "Kind": "stream",
+      "File": "sharedassets138.assets.resS",
+      "Offset": 14592864,
+      "Bytes": 131072,
+      "Width": 256,
+      "Height": 1024,
+      "Format": 10,
+      "Mips": 1,
+      "SHA256": "ee0c4fc21e61125d699beaf91baf66a0f125caebc3586042c83bc50f47f5c084"
+    },
+    "americanhollybark_normal": {
+      "Name": "AmericanHollyBark_Normal",
+      "Kind": "stream",
+      "File": "sharedassets138.assets.resS",
+      "Offset": 4543856,
+      "Bytes": 262144,
+      "Width": 256,
+      "Height": 1024,
+      "Format": 12,
+      "Mips": 1,
+      "SHA256": "d446abdfbbb3dbfc110af64d5a2275996457c728ffd0398f123639fad8a8c2a5"
+    },
+    "pine01_atlas_normal": {
+      "Name": "pine01_Atlas_Normal",
+      "Kind": "stream",
+      "File": "sharedassets29.assets.resS",
+      "Offset": 39453888,
+      "Bytes": 1376256,
+      "Width": 1024,
+      "Height": 1024,
+      "Format": 12,
+      "Mips": 3,
+      "SHA256": "b2e9a76d590e57312d67deb4d0c6ac8f9c29f8cabaa3892ed710257286734f61"
+    },
+    "pine01_atlas": {
+      "Name": "pine_Atlas_new",
+      "Kind": "stream",
+      "File": "sharedassets210.assets.resS",
+      "Offset": 0,
+      "Bytes": 5570560,
+      "Width": 2048,
+      "Height": 2048,
+      "Format": 12,
+      "Mips": 4,
+      "SHA256": "31bfc0b457ef204ec517ebc0e137805b01830bc023a5b3e22ff263a6acfc313c"
+    },
+    "grass2_n": {
+      "Name": "grass2_n",
+      "Kind": "bundle",
+      "File": "StreamingAssets/Windows/assets/content/location_objects/02_custom/fbx/_outdoor/_nature/grass/grass2_n",
+      "SHA256": "610f2f306d5767d9b5d57326cd96bcaf7ffeef80f819e4986864037738645c5f"
+    },
+    "grass_cut_dry_n": {
+      "Name": "grass_cut_n",
+      "Kind": "bundle",
+      "File": "StreamingAssets/Windows/assets/content/location_objects/city_old/mesh/grass from cw/grass_cut_n",
+      "SHA256": "790e13b56d241dd9df0d81348d3b407817e0c1e9d7da367902d36eee116b3d13"
+    },
+    "grass_02_512_d": {
+      "Name": "grass_02_512",
+      "Kind": "bundle",
+      "File": "StreamingAssets/Windows/assets/content/rock and boulders3/origin/grass/grass_02_512",
+      "SHA256": "911bfecf556c39825a180a08a6c9dd28b7649614420b13c7b028fa6183545b73"
+    },
+    "grass1_1_d": {
+      "Name": "grass1_1",
+      "Kind": "bundle",
+      "File": "StreamingAssets/Windows/assets/content/location_objects/city_old/mesh/grass from cw/grass1_1",
+      "SHA256": "61a8ab250016638b345fdf8a112f04c81adc9f65b0fc794570af1cb44c0c21ee"
+    }
+  },
+  "Spring": {
+    "grass1_1_d": {
+      "Name": "grass1_1_d_spring",
+      "Kind": "bundle",
+      "File": "StreamingAssets/Windows/assets/content/location_objects/city_old/mesh/grass from cw/grass1_1_d_spring",
+      "SHA256": "87f26733445a642633c024e722e0a9bdf236c0d208aa9b55e1c033aa91753612"
+    }
+  },
+  "AutumnLate": {
+    "grass1_1_d": {
+      "Name": "grass1_1_d_autumn_late",
+      "Kind": "bundle",
+      "File": "StreamingAssets/Windows/assets/content/location_objects/city_old/mesh/grass from cw/grass1_1_d_autumn_late",
+      "SHA256": "59a965eb9c0ec58aeb75d05ddf78889bbc43add1294bf70ffed86be475fc9fad"
+    }
+  }
+}

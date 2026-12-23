@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Client/">
+    <Project Path="Client/Norvinsk_Weather_Authority.Client.csproj" />
+  </Folder>
+  <Folder Name="/Server/">
+    <Project Path="Server/Norvinsk_Weather_Authority.csproj" />
+  </Folder>
+</Solution>

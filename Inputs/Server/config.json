@@ -1,0 +1,14 @@
+{
+  "season": "LiveCalendar",
+  "rotation": {
+    "Summer": 14,
+    "Autumn": 7,
+    "LateAutumn": 7,
+    "Winter": 14,
+    "EarlySpring": 7,
+    "Spring": 7
+  },
+  "winterWeather": "Natural",
+  "frostbite": true,
+  "frostbiteDamage": true
+}

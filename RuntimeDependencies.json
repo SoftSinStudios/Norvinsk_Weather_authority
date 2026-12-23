@@ -1,0 +1,132 @@
+{
+  "target": {
+    "spt": "5.0.0",
+    "eft": "1.3.5.1.48982",
+    "unity": "6000.5.7f1",
+    "platform": "Windows x64 / D3D11",
+    "sdk": ".NET 10",
+    "server": "1.0.3",
+    "client": "1.0.3",
+    "interopRuntime": "1.6.26.0"
+  },
+  "externalBuildReferences": {
+    "BepInEx/core/0Harmony.dll": "70e7647876b6c3d874ea99b56627a95d1dce2e1dd791981a002578a2febc9bbd",
+    "BepInEx/core/BepInEx.Core.dll": "44f13d887f970d42efbf64423c321705a7b407b29e1a6d4eccfdc0f56f70ff2a",
+    "BepInEx/core/BepInEx.Unity.IL2CPP.dll": "efe2cbfc5b7b5f98c277c6be2935664976f186d37dd4c49a039959e6d8dc5770",
+    "BepInEx/core/Il2CppInterop.Runtime.dll": "df0d5b3a5b3d4b127d6b68dc8e67c8b39121bc5f22a3593c8db9f606a1245546",
+    "BepInEx/interop/Assembly-CSharp.dll": "ce0e5e34766d1006cdac8820d2462703c21373ded05a95fbece1b7f0bf0358a9",
+    "BepInEx/interop/Comfort.dll": "86f64d633c5492f364570df18e0b91c0858331289c2cc6b11f2f97d834faede3",
+    "BepInEx/interop/Il2Cppmscorlib.dll": "12104a268589f98a75fed32c024789a40cd1aa6039aa640cc6e7a566ee73004d",
+    "BepInEx/interop/JBooth.MicroSplat.Core.dll": "d13dad27f4781b72ef31d872b4c3fe434ce372e808479fd2722ad9c0637129f1",
+    "BepInEx/interop/RenderStack.dll": "676cb2e999135c0b17250c6a89e89270c15bf9beb78c7cb9eb9bfab0f7bb847b",
+    "BepInEx/interop/Sirenix.Serialization.dll": "72fd6729dcad1cfe50bf78228d5a1fd568f423347bcde9a8ec44caa7d733eaeb",
+    "BepInEx/interop/UnityEngine.AssetBundleModule.dll": "4731fe94dc58f3eb2aae6bee482fc25c7f6b8f2dd79a755af1cc082f1043a970",
+    "BepInEx/interop/UnityEngine.CoreModule.dll": "0218b043134384acc5c3a7b9069dafb5c9fd3bb1712c0ea82b3de009e64e7227",
+    "BepInEx/interop/UnityEngine.TerrainModule.dll": "dc53901aebc5402d6e79cf48121e4e992bbfee24222bdf0dcf0f3dc8515e9b76",
+    "BepInEx/interop/UnityEngine.UI.dll": "1f82fde16a5305545563080946984989c5fc6a0f6f9d40cd0190f360949cb5e5",
+    "BepInEx/interop/UnityEngine.UIModule.dll": "e20e30a4292c25fb389615f26fe5e4f18040973b9044e2d18331d62094bb7ca1",
+    "SPT_Runtime/0Harmony.dll": "70e7647876b6c3d874ea99b56627a95d1dce2e1dd791981a002578a2febc9bbd",
+    "SPT_Runtime/SPTarkov.Common.dll": "ae0be99ffa44076e3b7c8c276857ee20349309c443849ed503647611cdd08512",
+    "SPT_Runtime/SPTarkov.DI.dll": "9702ead5a5882a71a93839a0636126548580f1c4bc4e3bf41345f762b8738c90",
+    "SPT_Runtime/SPTarkov.Server.Core.dll": "33f37caf6eb7b57c4af48641e7caf54c47c52ca02e53140b43875fce1b579da3",
+    "SPT_Runtime/SemanticVersioning.dll": "1ec4e9d7312678e23e40724207d871d0dd68a9518e39fe8165beb6e5f98b0961"
+  },
+  "runtimeNotes": [
+    "Use the initialized official Windows x64 SPT 5.0.0 installation and its native data files for build 48982. All listed seasonal assets are required together.",
+    "The source license covers original code and authored shaders. Redistribution rights for the seasonal payload require separate confirmation."
+  ],
+  "seasonalAssets": {
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/autumnlate-high.bc3": {
+      "bytes": 16777536,
+      "sha256": "81495ede31d3ad27ab37d6336a692634c059172c608b8daae497339dbde56fe3"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/autumnlate-low.bc3": {
+      "bytes": 1048896,
+      "sha256": "9d35ba3cc94fb2cead388f0db44ca3eb8a131c10e83cf2245a4c9a8436787043"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/autumnlate-normal.bc3": {
+      "bytes": 4194624,
+      "sha256": "9a54c8eabc95b3fb2258a18bb1cb5f70f47691c48651896256ea98dc9782c60c"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/foliage-bundle-cache.bin": {
+      "bytes": 177215984,
+      "sha256": "bc1435dd55d39bc26f33227c62009db67be46620f9b1ff3152e1e206cb7e40fb"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/foliage-manifest.json": {
+      "bytes": 243302,
+      "sha256": "5dc0e1e86a0687e244d56a548bc1e73a6012410eeaef880431922fb3abe5e4ec"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/nwa-early-spring": {
+      "bytes": 4221082,
+      "sha256": "691b57f3380487b1b92f1a669168aef0f3ce682cfb7d2b9aa86739ac1131354c"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/softsin-surface-snow": {
+      "bytes": 27424,
+      "sha256": "224587f26b1bf07952ac172808884da25fceaf5d0c463a71eaee9826d75c3cb4"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/spring-high.bc3": {
+      "bytes": 16777536,
+      "sha256": "07e55110943a2300932cd04c4813ca5d58706c489d3d55d238da9c125e707ff3"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/spring-low.bc3": {
+      "bytes": 1048896,
+      "sha256": "ff6e3bdf235000d7e87063d8f97b14834b277e0f1f58c6b6659e28685ee66438"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/spring-normal.bc3": {
+      "bytes": 4194624,
+      "sha256": "febf4342caeb7b82ce210f3c464217d13483265633648b9d66e915175eed847c"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/summer-high-normal.bc3": {
+      "bytes": 16777536,
+      "sha256": "3592ddc8109380f97b61e58584835dc9f74ad17f8488338674b30311b6070cfd"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/summer-high.bc3": {
+      "bytes": 16777536,
+      "sha256": "da193397ad7eeeebc7245aec149213d730229204a1ac751a78d30d9c9cd9ce20"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/summer-low-normal.bc3": {
+      "bytes": 1048896,
+      "sha256": "c30a8d5a00643c6e19a8d8ca5fd9967cbc264c672ad8405898455e337a222b12"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/summer-low.bc3": {
+      "bytes": 1048896,
+      "sha256": "ccd99364b16ad123887279b81e6907c48ba5cfed23a7429bb442b11e4bad1525"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/summer-normal-normal.bc3": {
+      "bytes": 4194624,
+      "sha256": "1bec186d3af82c37862ed880de4623119604dd3ef88887a30e38494b16a8686b"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/summer-normal.bc3": {
+      "bytes": 4194624,
+      "sha256": "646aeb97d165d6da3752c9e9047ed7c861d51afcf564b5a3f1f1892380c33b9a"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/terrain-manifest.json": {
+      "bytes": 5358,
+      "sha256": "d8fbf5a4f186f9d3e5de8b8d705debbcf35044288bc498fca535941a8a19caf5"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/winter-high.bc3": {
+      "bytes": 16777536,
+      "sha256": "a62e26f59864e18cb678fe7f4b8f6b16aa9c1d3c850585b6cb996d7a2452c33e"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/winter-low.bc3": {
+      "bytes": 1048896,
+      "sha256": "7c02ff3f38916044df4ac92fd50c67e29d6c61e51a526db4b9fa5b20b8bc03de"
+    },
+    "BepInEx/plugins/Norvinsk_Weather_Authority/SeasonTextures/winter-normal.bc3": {
+      "bytes": 4194624,
+      "sha256": "bf69b4d776fe8389563e232ff3180a2b71a09f9aa7cee6981f55c584481dc8c3"
+    }
+  },
+  "buildTools": [
+    ".NET 10 SDK",
+    "PowerShell 7",
+    "Python 3.8+ (packaging)",
+    "Unity 6000.5.7f1, Windows D3D11, com.unity.modules.assetbundle 1.0.0 (shader builds)"
+  ],
+  "embeddedSource": {
+    "MrFums/SeasonsRestored": {
+      "commit": "fea2982018ba7948902d6bb036ec1ab0e688cad8",
+      "notice": "THIRD-PARTY-NOTICES.txt"
+    }
+  }
+}
