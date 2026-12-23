@@ -1,4 +1,4 @@
-# Norvinsk Weather Authority 1.0.3
+# Norvinsk Weather Authority 1.0.0
 
 Select a season for local raids on official SPT 5.0.0, build 48982. The snow renderer targets Windows x64 and Direct3D 11. Other mods that override the same weather, foliage or terrain can conflict.
 
@@ -30,13 +30,20 @@ Select a season for local raids on official SPT 5.0.0, build 48982. The snow ren
 
 ![Flowering ground cover beside the forest road](screenshots/Spring.png)
 
-## Factory showcase
+## Factory showcase - Day
 
 ![Snow beneath the damaged Factory roof](screenshots/Factory1.png)
 
 ![Snow in the Factory courtyard](screenshots/Factory2.png)
 
 ![Winter view across the Factory floor](screenshots/Factory3.png)
+
+## Factory showcase - Night
+
+![Winter view across the Factory floor](screenshots/Factory_Night1.png)
+
+
+![Winter view across the Factory floor](screenshots/Factory_Night2.png)
 
 ## Install
 
